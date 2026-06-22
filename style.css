@@ -7,7 +7,6 @@
 
 .balao::after{
     content: '';
-
     display:block;
     position:absolute;
     margin-top:20px;
